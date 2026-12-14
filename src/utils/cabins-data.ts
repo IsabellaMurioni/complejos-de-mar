@@ -1,9 +1,9 @@
 import vipPortada from '@/assets/complexes/cabanas-vip/portada.jpg'
-const mimmoVideo = 'https://flil8c9xwmo8z3dc.public.blob.vercel-storage.com/mimmo.mp4'
-const mimmoIIVideo = 'https://flil8c9xwmo8z3dc.public.blob.vercel-storage.com/mimmo-ii.mp4'
-const azaharVideo = 'https://flil8c9xwmo8z3dc.public.blob.vercel-storage.com/azahar.mp4'
-const amigosVideo = 'https://flil8c9xwmo8z3dc.public.blob.vercel-storage.com/amigos.mp4'
-const chacrasVideo = 'https://flil8c9xwmo8z3dc.public.blob.vercel-storage.com/chacras.mp4'
+const mimmoVideo = '/videos/mimmo.mp4'
+const mimmoIIVideo = '/videos/mimmo-ii.mp4'
+const azaharVideo = '/videos/azahar.mp4'
+const amigosVideo = '/videos/amigos.mp4'
+const chacrasVideo = '/videos/chacras.mp4'
 
 // ── Image imports via import.meta.glob ──
 const _mimmoFachada = import.meta.glob<string>(
@@ -317,7 +317,6 @@ export const cabins: Cabin[] = [
       'Casas Azahar son dos casas independientes en el bosque de Mar de las Pampas, ubicadas en Juan de Garay 500 y Av. Cruz del Sur. A dos cuadras del centro y cinco del mar, ofrecen privacidad, naturaleza y una atmósfera difícil de encontrar en la costa.',
     image: sortImages(_azaharI)[0],
     video: azaharVideo,
-    videoScale: 1.6,
     amenities: ['WiFi', 'Jardín Privado', 'Parrilla Individual', 'Sector de estacionamiento', 'Aire Acondicionado', 'Vajilla completa', 'Cafetera eléctrica', 'Tostadora', 'Pava', 'Microondas'],
     featured: true,
     mapUrl: 'https://www.google.com/maps?q=-37.3224945,-57.0233993&output=embed',

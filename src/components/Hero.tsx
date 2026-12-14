@@ -1,7 +1,8 @@
 import { Button } from '@/components/ui/button'
 import { ArrowRight } from 'lucide-react'
 import { motion } from 'framer-motion'
-const heroVideo = 'https://flil8c9xwmo8z3dc.public.blob.vercel-storage.com/hero.mp4'
+const heroVideo = '/videos/hero.mp4'
+const heroPoster = '/videos/hero.jpg'
 
 const containerVariants: Record<string, any> = {
   hidden: { opacity: 0 },
@@ -37,6 +38,7 @@ export function Hero() {
         muted
         loop
         playsInline
+        poster={heroPoster}
       >
         <source src={heroVideo} type="video/mp4" />
       </video>

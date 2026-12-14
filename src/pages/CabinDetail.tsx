@@ -364,6 +364,7 @@ export function CabinDetail() {
           <video
             key={cabin.id}
             autoPlay muted loop playsInline
+            poster={cabin.video.replace(/\.mp4$/, '.jpg')}
             className="absolute inset-0 w-full h-full object-cover"
             style={cabin.videoScale ? { transform: `scale(${cabin.videoScale})`, transformOrigin: 'center' } : undefined}
           >
